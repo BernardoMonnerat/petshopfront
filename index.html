@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet&Style</title>
+    <link href="src/output.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--Navbar-->
+<div class="bg-yellow-200 p-10 flex justify-between items-center">
+
+    <h1 class="font-bold text-xl">Pet&Style</h1>
+
+<div class="">
+    <input 
+        class="border rounded-lg px-4 py-2 mr-5"
+        type="text" 
+        id="searchbar" 
+        name="searchbar" 
+        placeholder="Pesquise aqui"
+    >
+    <button class="border-2 rounded-lg  px-4 py-2 hover:bg-blue-200 text-" type="submit">buscar</button>
+</div>
+</div>
+    <!--header-->
+    <header class="bg-yellow-200 py-20">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h1 class="font-bold text-3xl md:text-5xl">
+            Cuidando do seu melhor amigo como ele merece!
+        </h1>
+
+        <p class=" font-bold text-lg md:text-xl">
+            Qualidade e cuidado para quem você mais ama.
+        </p>
+
+        <div class="mt-10 flex justify-center">
+            <img 
+              src="img/imghero.jpg" 
+              alt="Pet shop"
+              class="rounded-2xl shadow-xl w-full max-w-3xl"
+            >
+        </div>
+
+    </div>
+</header>
+    <!--main/sections-->
+    <section class="bg-yellow-200">
+        <h2 class="text-center text-3xl p-10 ">De uma olhadinha em alguns de nossos produtos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="ml-4 mr-4 mbg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl duration-300">
+                <img src="https://images.unsplash.com/photo-1591584250171-04144f07ad3c?auto=format&fit=crop&q=80&w=500" alt="Caminha" class="w-full h-48 object-cover">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl mb-2">Caminha Nuvem</h3>
+                    <p class="text-gray-600 mb-4 text-sm">O máximo de conforto para o sono do seu pet.</p>
+                    <span class="text-lg font-bold text-yellow-600 block mb-4">R$ 129,90</span>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-4 rounded-full w-full transition">Comprar</button>
+                </div>
+            </div>
+
+            <div class=" ml-4 mr-4 bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl  duration-300">
+                <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&q=80&w=500" alt="Brinquedo" class="w-full h-48 object-cover">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl mb-2">Mordedor Interativo</h3>
+                    <p class="text-gray-600 mb-4 text-sm">Resistente e ideal para gastar energia.</p>
+                    <span class="text-lg font-bold text-yellow-600 block mb-4">R$ 45,00</span>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-4 rounded-full w-full transition">Comprar</button>
+                </div>
+            </div>
+
+            <div class="ml-4 mr-4 bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl  duration-300">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=500" alt="Coleira" class="w-full h-48 object-cover">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl mb-2">Coleira Estilosa</h3>
+                    <p class="text-gray-600 mb-4 text-sm">Segurança com um toque de elegância.</p>
+                    <span class="text-lg font-bold text-yellow-600 block mb-4">R$ 35,90</span>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-4 rounded-full w-full transition">Comprar</button>
+                </div>
+            </div>
+
+            <div class="ml-4 mr-4 bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl  duration-300">
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&q=80&w=500" alt="Petisco" class="w-full h-48 object-cover">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl mb-2">Petiscos Naturais</h3>
+                    <p class="text-gray-600 mb-4 text-sm">Saudável, saboroso e 100% natural.</p>
+                    <span class="text-lg font-bold text-yellow-600 block mb-4">R$ 19,90</span>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-4 rounded-full w-full transition">Comprar</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+    <!--Depoimentos-->
+    <section class="bg-white py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">O que dizem os donos de pets</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-yellow-50 p-6 rounded-2xl border-l-4 border-yellow-400 italic">
+                <p class="text-gray-700 mb-4">"A melhor caminha que já comprei! Meu Golden não quer sair mais dela."</p>
+                <span class="font-bold text-sm">— Mariana Silva</span>
+            </div>
+
+            <div class="bg-yellow-50 p-6 rounded-2xl border-l-4 border-yellow-400 italic">
+                <p class="text-gray-700 mb-4">"Atendimento impecável e os brinquedos são super resistentes. Recomendo!"</p>
+                <span class="font-bold text-sm">— Ricardo Souza</span>
+            </div>
+
+            <div class="bg-yellow-50 p-6 rounded-2xl border-l-4 border-yellow-400 italic">
+                <p class="text-gray-700 mb-4">"Os petiscos naturais fizeram muito bem para a digestão do meu gatinho."</p>
+                <span class="font-bold text-sm">— Ana Beatriz</span>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!--contato-->
+    <section class="bg-yellow-200 py-16 px-4">
+        <div class="max-w-5xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                
+                <div class="p-10 bg-yellow-400 flex flex-col justify-center">
+                    <h2 class="text-3xl font-bold mb-6">Fale com a gente!</h2>
+                    <p class="mb-8 font-medium">Tire suas dúvidas ou faça um pedido especial para o seu melhor amigo.</p>
+                    
+                    <div class="space-y-4">
+                        <p class="flex items-center gap-3"><strong>📧 E-mail:</strong> oi@petstyle.com</p>
+                        <p class="flex items-center gap-3"><strong>📞 WhatsApp:</strong> (11) 99999-9999</p>
+                        <p class="flex items-center gap-3"><strong>📍 Local:</strong> São Paulo, SP</p>
+                    </div>
+                </div>
+    
+                <div class="p-10">
+                    <form action="#" class="space-y-4">
+                        <div>
+                            <label class="block font-bold mb-1">Seu Nome</label>
+                            <input type="text" placeholder="Como te chamamos?" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-yellow-400">
+                        </div>
+                        <div>
+                            <label class="block font-bold mb-1">E-mail</label>
+                            <input type="email" placeholder="seu@email.com" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-yellow-400">
+                        </div>
+                        <div>
+                            <label class="block font-bold mb-1">Mensagem</label>
+                            <textarea rows="3" placeholder="No que podemos ajudar?" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-yellow-400"></textarea>
+                        </div>
+                        <button class="bg-yellow-400 hover:bg-black hover:text-white text-black font-bold py-3 px-6 rounded-lg w-full transition duration-300">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+    
+            </div>
+        </div>
+    </section>
+
+    <!--footer-->
+       <footer class="bg-white border-t border-yellow-200 pt-16 pb-8 px-4">
+           <div class="max-w-6xl mx-auto">
+               <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                   
+                   <div class="col-span-1 md:col-span-1 text-center md:text-left">
+                       <h2 class="text-2xl font-bold mb-4">Pet&Style</h2>
+                       <p class="text-gray-600 text-sm italic">
+                           Cuidando de cada detalhe para o bem-estar do seu melhor amigo.
+                       </p>
+                   </div>
+       
+                   <div class="text-center md:text-left">
+                       <h3 class="font-bold text-lg mb-4">Menu</h3>
+                       <ul class="space-y-2 text-gray-600">
+                           <li><a href="#" class="hover:text-yellow-500 transition">Início</a></li>
+                           <li><a href="#" class="hover:text-yellow-500 transition">Produtos</a></li>
+                           <li><a href="#" class="hover:text-yellow-500 transition">Depoimentos</a></li>
+                           <li><a href="#" class="hover:text-yellow-500 transition">Contato</a></li>
+                       </ul>
+                   </div>
+       
+                   <div class="text-center md:text-left">
+                       <h3 class="font-bold text-lg mb-4">Horários</h3>
+                       <ul class="space-y-2 text-gray-600">
+                           <li>Seg - Sex: 08h às 19h</li>
+                           <li>Sábado: 09h às 14h</li>
+                           <li>Domingo: Fechado</li>
+                       </ul>
+                   </div>
+       
+                   <div class="text-center md:text-left">
+                       <h3 class="font-bold text-lg mb-4">Siga-nos</h3>
+                       <div class="flex justify-center md:justify-start gap-4">
+                           <a href="#" class="bg-yellow-400 p-3 rounded-full hover:bg-black hover:text-white transition">
+                               IG
+                           </a>
+                           <a href="#" class="bg-yellow-400 p-3 rounded-full hover:bg-black hover:text-white transition">
+                               FB
+                           </a>
+                           <a href="#" class="bg-yellow-400 p-3 rounded-full hover:bg-black hover:text-white transition">
+                               TT
+                           </a>
+                       </div>
+                   </div>
+       
+               </div>
+       
+               <div class="border-t border-gray-100 pt-8 text-center text-sm text-gray-500">
+                   <p>&copy; 2024 Pet&Style. Todos os direitos reservados. Feito com ❤️ para o seu pet.</p>
+               </div>
+           </div>
+       </footer> 
+    
+    
+</body>
+</html>
